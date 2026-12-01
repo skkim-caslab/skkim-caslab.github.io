@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | Seulki Kim</title>
+  <meta name="description" content="Research of Seulki Kim, Ph.D. student at DGIST: processing-in-memory for sparse LLMs, in-memory vector search, on-device LLM accelerators, and efficient datacenter systems.">
+  <link rel="canonical" href="https://skkim-caslab.github.io/research.html">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="index.html">Seulki Kim</a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="index.html#about">About</a>
+      <a href="index.html#work">Publications</a>
+      <a href="research.html" aria-current="page">Research</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#education">Education</a>
+      <a href="index.html#honors">Honors</a>
+      <a href="index.html#contact">Contact</a>
+      <a class="nav-all" href="publications.html">All publications →</a>
+    </nav>
+  </div>
+</header>
+
+<main class="content" id="main">
+    <section class="section page-top" aria-labelledby="page-h">
+      <h1 class="page-title" id="page-h">Research</h1>
+      <p class="page-intro">LLM decoding and billion-scale vector search are limited by memory bandwidth, not arithmetic. I co-design data layouts and the memory hardware that consumes them, across four areas.</p>
+    </section>
+
+    <section class="section" id="research" aria-label="Research areas">
+      <div class="banks">
+        <article class="bank t-pim" id="focus-pim">
+          <p class="bank-tag">Bank 0 · PIM</p>
+          <h3>Processing-in-memory for sparse LLMs</h3>
+          <p class="bank-concept">Make sparsity something DRAM-bank hardware can actually use.</p>
+          <p class="bank-text">Commercial bank-level PIM pairs a fixed-function MAC with each DRAM bank, but pruning rarely pays off there: index metadata can outweigh the savings, and the MACs cannot skip zeros. I align pruning with the PIM datapath, using bitmap-indexed contiguous blocks and all-bank-balanced pruning, so sparse weights and KV caches run on the dense pipeline.</p>
+          <p class="bank-papers"><a href="publications.html#work-blockpim">BlockPIM</a> · <a href="publications.html#work-unipim">UniPIM</a> · <a href="publications.html#ndpool">NDPool</a></p>
+        </article>
+        <article class="bank t-search" id="focus-search">
+          <p class="bank-tag">Bank 1 · Search</p>
+          <h3>In-memory vector search</h3>
+          <p class="bank-concept">Choose a compression format the memory can stream.</p>
+          <p class="bank-text">Approximate nearest neighbor search behind RAG and vector databases is bandwidth-bound at billion scale. Codebook compression needs lookup-table gathers that bank-level PIM serializes. I encode vectors so distance computation becomes streaming shift-and-add, and study cluster-aware hybrid in-memory execution for billion-scale search.</p>
+          <p class="bank-papers"><a href="publications.html#work-sanns">S-ANNS</a> · <a href="publications.html#cabin">CABIN</a></p>
+        </article>
+        <article class="bank t-device" id="focus-device">
+          <p class="bank-tag">Bank 2 · Device</p>
+          <h3>On-device LLM accelerators</h3>
+          <p class="bank-concept">Manage on-chip memory at runtime, not only at compile time.</p>
+          <p class="bank-text">Mobile NPUs have a few megabytes of SRAM and low-bandwidth LPDDR, while decoding alternates between compute- and I/O-bound phases. Static compiler tiling cannot follow this. I add lightweight hardware for fine-grained block allocation, preloading into idle bandwidth, and early reclamation.</p>
+          <p class="bank-papers"><a href="publications.html#work-smooth">SMOOTH</a></p>
+        </article>
+        <article class="bank t-system" id="focus-system">
+          <p class="bank-tag">Bank 3 · System</p>
+          <h3>Efficient datacenter systems</h3>
+          <p class="bank-concept">Carry the same efficiency goals up to the server.</p>
+          <p class="bank-text">Beyond accelerators, I contribute to system work on shared execution for LLM inference on CXL near-data-processing systems, and on core management that saves energy for latency-critical cloud services.</p>
+          <p class="bank-papers"><a href="publications.html#ndpool">NDPool</a> · <a href="publications.html#ecocore">EcoCore</a></p>
+        </article>
+      </div>
+
+      <div class="stack">
+        <h3>Across the stack</h3>
+        <table class="stack-table">
+          <tbody>
+            <tr><th scope="row">LLM &amp; retrieval workloads</th><td>PyTorch, Hugging Face, OPT / LLaMA / MoE, ANNS benchmarks</td><td><a href="publications.html#work-unipim">UniPIM</a> · <a href="publications.html#work-smooth">SMOOTH</a> · <a href="publications.html#work-sanns">S-ANNS</a></td></tr>
+            <tr><th scope="row">Compression &amp; data layout</th><td>Block pruning, bitmaps, Power-of-Two quantization</td><td><a href="publications.html#work-blockpim">BlockPIM</a> · <a href="publications.html#work-unipim">UniPIM</a> · <a href="publications.html#work-sanns">S-ANNS</a></td></tr>
+            <tr><th scope="row">PIM &amp; NPU microarchitecture</th><td>Verilog RTL, synthesis</td><td><a href="publications.html#work-unipim">UniPIM</a> · <a href="publications.html#work-smooth">SMOOTH</a> · <a href="publications.html#work-blockpim">BlockPIM</a></td></tr>
+            <tr><th scope="row">Performance &amp; memory simulation</th><td>LLMCompass, ScaleSim, Ramulator</td><td><a href="publications.html#work-smooth">SMOOTH</a> · <a href="publications.html#work-unipim">UniPIM</a> · <a href="publications.html#work-sanns">S-ANNS</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span>© 2026 Seulki Kim</span>
+      <span>Updated <time datetime="2026-11">November 2026</time></span>
+    </footer>
+</main>
+
+<script src="assets/js/site.js"></script>
+</body>
+</html>
