@@ -11,8 +11,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/research.css">
 </head>
-<body>
+<body class="page-research">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="bar">
@@ -31,53 +32,180 @@
 </header>
 
 <main class="content" id="main">
-    <section class="section page-top" aria-labelledby="page-h">
-      <h1 class="page-title" id="page-h">Research</h1>
-      <p class="page-intro">LLM decoding and billion-scale vector search are limited by memory bandwidth, not arithmetic. I co-design data layouts and the memory hardware that consumes them, across four areas.</p>
+    <section class="rs-hero" aria-labelledby="page-h">
+      <div class="rs-hero-grid">
+        <div>
+          <p class="rs-kicker">Research</p>
+          <h1 id="page-h">Bringing computation to <em>where the data lives</em>.</h1>
+          <p class="rs-lede">LLM decoding and billion-scale vector search are limited by memory bandwidth, not arithmetic. Compression and sparsity should cut that traffic, but their formats rarely match how memory hardware moves data. I co-design data layouts and the memory hardware that consumes them.</p>
+          <nav class="rs-jump" aria-label="Research areas">
+            <a class="t-pim" href="#focus-pim">Processing-in-Memory</a>
+            <a class="t-search" href="#focus-search">Vector Search</a>
+            <a class="t-device" href="#focus-device">On-Device LLMs</a>
+            <a class="t-system" href="#focus-system">Datacenter Systems</a>
+          </nav>
+        </div>
+        <div>
+          <svg class="rs-banks" viewBox="0 0 440 312" role="img" aria-labelledby="rs-banks-t"><title id="rs-banks-t">Four DRAM banks, each streaming data blocks up to its own compute unit, one bank per research area</title>
+          <text class="lbl" x="16" y="20">Compute beside the data</text>
+          <rect class="glow" x="13" y="31" width="98" height="42" rx="9" fill="#8b72ff" opacity=".35" style="animation-delay:0.00s;filter:blur(6px)"/>
+          <rect x="16" y="34" width="92" height="36" rx="7" fill="#8b72ff"/>
+          <text class="pe-t" x="62" y="57" text-anchor="middle">PE</text>
+          <line x1="62" y1="72" x2="62" y2="92" stroke="#8b72ff" stroke-opacity=".5" stroke-dasharray="3 3"/>
+          <rect class="cell" x="16" y="96" width="42" height="24" rx="4"/><rect class="cell" x="66" y="96" width="42" height="24" rx="4"/>
+          <rect class="cell" x="16" y="128" width="42" height="24" rx="4"/><rect class="cell" x="66" y="128" width="42" height="24" rx="4"/>
+          <rect class="cell" x="16" y="160" width="42" height="24" rx="4"/><rect class="cell" x="66" y="160" width="42" height="24" rx="4"/>
+          <rect class="cell" x="16" y="192" width="42" height="24" rx="4"/><rect class="cell" x="66" y="192" width="42" height="24" rx="4"/>
+          <rect class="cell" x="16" y="224" width="42" height="24" rx="4"/><rect class="cell" x="66" y="224" width="42" height="24" rx="4"/>
+          <rect class="pkt" x="25" y="232" width="24" height="10" rx="3" fill="#8b72ff" style="animation-delay:0.00s"/>
+          <rect class="pkt" x="75" y="232" width="24" height="10" rx="3" fill="#8b72ff" style="animation-delay:1.40s"/>
+          <text class="bank-t" x="62" y="276" text-anchor="middle" fill="#8b72ff">PIM</text>
+          <rect class="glow" x="117" y="31" width="98" height="42" rx="9" fill="#2dd4bf" opacity=".35" style="animation-delay:0.35s;filter:blur(6px)"/>
+          <rect x="120" y="34" width="92" height="36" rx="7" fill="#2dd4bf"/>
+          <text class="pe-t" x="166" y="57" text-anchor="middle">PE</text>
+          <line x1="166" y1="72" x2="166" y2="92" stroke="#2dd4bf" stroke-opacity=".5" stroke-dasharray="3 3"/>
+          <rect class="cell" x="120" y="96" width="42" height="24" rx="4"/><rect class="cell" x="170" y="96" width="42" height="24" rx="4"/>
+          <rect class="cell" x="120" y="128" width="42" height="24" rx="4"/><rect class="cell" x="170" y="128" width="42" height="24" rx="4"/>
+          <rect class="cell" x="120" y="160" width="42" height="24" rx="4"/><rect class="cell" x="170" y="160" width="42" height="24" rx="4"/>
+          <rect class="cell" x="120" y="192" width="42" height="24" rx="4"/><rect class="cell" x="170" y="192" width="42" height="24" rx="4"/>
+          <rect class="cell" x="120" y="224" width="42" height="24" rx="4"/><rect class="cell" x="170" y="224" width="42" height="24" rx="4"/>
+          <rect class="pkt" x="129" y="232" width="24" height="10" rx="3" fill="#2dd4bf" style="animation-delay:0.35s"/>
+          <rect class="pkt" x="179" y="232" width="24" height="10" rx="3" fill="#2dd4bf" style="animation-delay:1.75s"/>
+          <text class="bank-t" x="166" y="276" text-anchor="middle" fill="#2dd4bf">SEARCH</text>
+          <rect class="glow" x="221" y="31" width="98" height="42" rx="9" fill="#f472b6" opacity=".35" style="animation-delay:0.70s;filter:blur(6px)"/>
+          <rect x="224" y="34" width="92" height="36" rx="7" fill="#f472b6"/>
+          <text class="pe-t" x="270" y="57" text-anchor="middle">PE</text>
+          <line x1="270" y1="72" x2="270" y2="92" stroke="#f472b6" stroke-opacity=".5" stroke-dasharray="3 3"/>
+          <rect class="cell" x="224" y="96" width="42" height="24" rx="4"/><rect class="cell" x="274" y="96" width="42" height="24" rx="4"/>
+          <rect class="cell" x="224" y="128" width="42" height="24" rx="4"/><rect class="cell" x="274" y="128" width="42" height="24" rx="4"/>
+          <rect class="cell" x="224" y="160" width="42" height="24" rx="4"/><rect class="cell" x="274" y="160" width="42" height="24" rx="4"/>
+          <rect class="cell" x="224" y="192" width="42" height="24" rx="4"/><rect class="cell" x="274" y="192" width="42" height="24" rx="4"/>
+          <rect class="cell" x="224" y="224" width="42" height="24" rx="4"/><rect class="cell" x="274" y="224" width="42" height="24" rx="4"/>
+          <rect class="pkt" x="233" y="232" width="24" height="10" rx="3" fill="#f472b6" style="animation-delay:0.70s"/>
+          <rect class="pkt" x="283" y="232" width="24" height="10" rx="3" fill="#f472b6" style="animation-delay:2.10s"/>
+          <text class="bank-t" x="270" y="276" text-anchor="middle" fill="#f472b6">DEVICE</text>
+          <rect class="glow" x="325" y="31" width="98" height="42" rx="9" fill="#fbbf24" opacity=".35" style="animation-delay:1.05s;filter:blur(6px)"/>
+          <rect x="328" y="34" width="92" height="36" rx="7" fill="#fbbf24"/>
+          <text class="pe-t" x="374" y="57" text-anchor="middle">PE</text>
+          <line x1="374" y1="72" x2="374" y2="92" stroke="#fbbf24" stroke-opacity=".5" stroke-dasharray="3 3"/>
+          <rect class="cell" x="328" y="96" width="42" height="24" rx="4"/><rect class="cell" x="378" y="96" width="42" height="24" rx="4"/>
+          <rect class="cell" x="328" y="128" width="42" height="24" rx="4"/><rect class="cell" x="378" y="128" width="42" height="24" rx="4"/>
+          <rect class="cell" x="328" y="160" width="42" height="24" rx="4"/><rect class="cell" x="378" y="160" width="42" height="24" rx="4"/>
+          <rect class="cell" x="328" y="192" width="42" height="24" rx="4"/><rect class="cell" x="378" y="192" width="42" height="24" rx="4"/>
+          <rect class="cell" x="328" y="224" width="42" height="24" rx="4"/><rect class="cell" x="378" y="224" width="42" height="24" rx="4"/>
+          <rect class="pkt" x="337" y="232" width="24" height="10" rx="3" fill="#fbbf24" style="animation-delay:1.05s"/>
+          <rect class="pkt" x="387" y="232" width="24" height="10" rx="3" fill="#fbbf24" style="animation-delay:2.45s"/>
+          <text class="bank-t" x="374" y="276" text-anchor="middle" fill="#fbbf24">SYSTEM</text>
+          <rect x="16" y="288" width="404" height="1" fill="rgba(255,255,255,.18)"/>
+          <text class="lbl" x="16" y="306">DRAM</text><text class="lbl" x="420" y="306" text-anchor="end">Bandwidth-bound workloads</text>
+          </svg>
+        </div>
+      </div>
     </section>
 
-    <section class="section" id="research" aria-label="Research areas">
-      <div class="banks">
-        <article class="bank t-pim" id="focus-pim">
-          <p class="bank-tag">Bank 0 · PIM</p>
-          <h3>Processing-in-memory for sparse LLMs</h3>
-          <p class="bank-concept">Make sparsity something DRAM-bank hardware can actually use.</p>
-          <p class="bank-text">Commercial bank-level PIM pairs a fixed-function MAC with each DRAM bank, but pruning rarely pays off there: index metadata can outweigh the savings, and the MACs cannot skip zeros. I align pruning with the PIM datapath, using bitmap-indexed contiguous blocks and all-bank-balanced pruning, so sparse weights and KV caches run on the dense pipeline.</p>
-          <p class="bank-papers"><a href="publications.html#work-blockpim">BlockPIM</a> · <a href="publications.html#work-unipim">UniPIM</a> · <a href="publications.html#ndpool">NDPool</a></p>
-        </article>
-        <article class="bank t-search" id="focus-search">
-          <p class="bank-tag">Bank 1 · Search</p>
-          <h3>In-memory vector search</h3>
-          <p class="bank-concept">Choose a compression format the memory can stream.</p>
-          <p class="bank-text">Approximate nearest neighbor search behind RAG and vector databases is bandwidth-bound at billion scale. Codebook compression needs lookup-table gathers that bank-level PIM serializes. I encode vectors so distance computation becomes streaming shift-and-add, and study cluster-aware hybrid in-memory execution for billion-scale search.</p>
-          <p class="bank-papers"><a href="publications.html#work-sanns">S-ANNS</a> · <a href="publications.html#cabin">CABIN</a></p>
-        </article>
-        <article class="bank t-device" id="focus-device">
-          <p class="bank-tag">Bank 2 · Device</p>
-          <h3>On-device LLM accelerators</h3>
-          <p class="bank-concept">Manage on-chip memory at runtime, not only at compile time.</p>
-          <p class="bank-text">Mobile NPUs have a few megabytes of SRAM and low-bandwidth LPDDR, while decoding alternates between compute- and I/O-bound phases. Static compiler tiling cannot follow this. I add lightweight hardware for fine-grained block allocation, preloading into idle bandwidth, and early reclamation.</p>
-          <p class="bank-papers"><a href="publications.html#work-smooth">SMOOTH</a></p>
-        </article>
-        <article class="bank t-system" id="focus-system">
-          <p class="bank-tag">Bank 3 · System</p>
-          <h3>Efficient datacenter systems</h3>
-          <p class="bank-concept">Carry the same efficiency goals up to the server.</p>
-          <p class="bank-text">Beyond accelerators, I contribute to system work on shared execution for LLM inference on CXL near-data-processing systems, and on core management that saves energy for latency-critical cloud services.</p>
-          <p class="bank-papers"><a href="publications.html#ndpool">NDPool</a> · <a href="publications.html#ecocore">EcoCore</a></p>
-        </article>
-      </div>
+    <div class="rs-numbers" aria-label="Headline results">
+      <a class="rs-num t-pim" href="publications.html#work-blockpim" data-overview="blockpim"><b>8.0×</b><span>peak speedup over an NPU for sparse LLM inference on dense PIM</span><small>BlockPIM · CAL 2026</small></a>
+      <a class="rs-num t-pim" href="publications.html#work-unipim" data-overview="unipim"><b>2.1×</b><span>peak decode throughput over SparsePIM</span><small>UniPIM · HPCA 2027</small></a>
+      <a class="rs-num t-device" href="publications.html#work-smooth" data-overview="smooth"><b>−73.0%</b><span>best-case Time-to-Last-Token on mobile SoCs</span><small>SMOOTH · ISCA 2026</small></a>
+      <a class="rs-num t-search" href="publications.html#work-sanns" data-overview="sanns"><b>−58.9%</b><span>PE power vs an FP32 MAC for vector search</span><small>S-ANNS · CAL 2026</small></a>
+    </div>
 
-      <div class="stack">
-        <h3>Across the stack</h3>
-        <table class="stack-table">
-          <tbody>
-            <tr><th scope="row">LLM &amp; retrieval workloads</th><td>PyTorch, Hugging Face, OPT / LLaMA / MoE, ANNS benchmarks</td><td><a href="publications.html#work-unipim">UniPIM</a> · <a href="publications.html#work-smooth">SMOOTH</a> · <a href="publications.html#work-sanns">S-ANNS</a></td></tr>
-            <tr><th scope="row">Compression &amp; data layout</th><td>Block pruning, bitmaps, Power-of-Two quantization</td><td><a href="publications.html#work-blockpim">BlockPIM</a> · <a href="publications.html#work-unipim">UniPIM</a> · <a href="publications.html#work-sanns">S-ANNS</a></td></tr>
-            <tr><th scope="row">PIM &amp; NPU microarchitecture</th><td>Verilog RTL, synthesis</td><td><a href="publications.html#work-unipim">UniPIM</a> · <a href="publications.html#work-smooth">SMOOTH</a> · <a href="publications.html#work-blockpim">BlockPIM</a></td></tr>
-            <tr><th scope="row">Performance &amp; memory simulation</th><td>LLMCompass, ScaleSim, Ramulator</td><td><a href="publications.html#work-smooth">SMOOTH</a> · <a href="publications.html#work-unipim">UniPIM</a> · <a href="publications.html#work-sanns">S-ANNS</a></td></tr>
-          </tbody>
-        </table>
+    <section class="section" style="padding-top:56px" aria-labelledby="thesis-h">
+      <div class="sec-head"><h2 id="thesis-h">The problem I work on</h2></div>
+      <div class="rs-thesis">
+        <div class="rs-step"><span class="rs-step-n">1</span><h3>Bandwidth, not arithmetic</h3><p>Token-by-token decoding and billion-scale search read far more bytes than they compute on, so memory sets the speed.</p></div>
+        <div class="rs-step"><span class="rs-step-n">2</span><h3>Formats that don’t fit</h3><p>Pruning indices, codebooks and static tiling look efficient on paper but break the way DRAM banks and scratchpads move data.</p></div>
+        <div class="rs-step"><span class="rs-step-n">3</span><h3>Co-design both sides</h3><p>I reshape the data layout to the hardware and add only the hardware the layout needs, so savings survive to real throughput.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="research" aria-labelledby="areas-h">
+      <div class="sec-head"><h2 id="areas-h">Research areas</h2></div>
+
+      <article class="rs-area t-pim" id="focus-pim">
+        <div class="rs-area-text">
+          <span class="rs-idx" aria-hidden="true">01</span>
+          <p class="bank-tag">Bank 0 · PIM</p>
+          <h2>Processing-in-memory for sparse LLMs</h2>
+          <p class="rs-quote">Make sparsity something DRAM-bank hardware can actually use.</p>
+          <p class="rs-body">Commercial bank-level PIM pairs a fixed-function MAC with each DRAM bank, but pruning rarely pays off there: index metadata can outweigh the savings, and the MACs cannot skip zeros. I align pruning with the PIM datapath, using bitmap-indexed contiguous blocks and all-bank-balanced pruning, so sparse weights and KV caches run on the dense pipeline.</p>
+          <div class="rs-chips">
+            <a class="rs-chip" href="publications.html#work-unipim" data-overview="unipim">UniPIM <small>HPCA 2027</small></a>
+            <a class="rs-chip" href="publications.html#work-blockpim" data-overview="blockpim">BlockPIM <small>CAL 2026</small></a>
+            <a class="rs-chip" href="publications.html#ndpool">NDPool <small>CAL 2026</small></a>
+          </div>
+        </div>
+        <button class="rs-figure" type="button" data-overview="unipim" aria-label="UniPIM overview"><img src="assets/images/papers/unipim.svg" alt="Index-based sparse PIM gives each DRAM bank different work and large index metadata; UniPIM uses a small bitmap and 32-byte blocks with equal work per bank." width="760" height="400" loading="lazy"><span class="rs-figure-cap"><span>UniPIM · bank-balanced blocks</span><span>Overview →</span></span></button>
+      </article>
+
+      <article class="rs-area t-search flip" id="focus-search">
+        <div class="rs-area-text">
+          <span class="rs-idx" aria-hidden="true">02</span>
+          <p class="bank-tag">Bank 1 · Search</p>
+          <h2>In-memory vector search</h2>
+          <p class="rs-quote">Choose a compression format the memory can stream.</p>
+          <p class="rs-body">Approximate nearest neighbor search behind RAG and vector databases is bandwidth-bound at billion scale. Codebook compression needs lookup-table gathers that bank-level PIM serializes. I encode vectors so distance computation becomes streaming shift-and-add, and study cluster-aware hybrid in-memory execution for billion-scale search.</p>
+          <div class="rs-chips">
+            <a class="rs-chip" href="publications.html#work-sanns" data-overview="sanns">S-ANNS <small>CAL 2026</small></a>
+            <a class="rs-chip" href="publications.html#cabin">CABIN <small>CAL 2026</small></a>
+          </div>
+        </div>
+        <button class="rs-figure" type="button" data-overview="sanns" aria-label="S-ANNS overview"><img src="assets/images/papers/sanns.svg" alt="A float32 value multiplied in an FP32 MAC versus the same value stored as signed powers of two and computed with shifts and an adder." width="760" height="400" loading="lazy"><span class="rs-figure-cap"><span>S-ANNS · shift-and-add PIM</span><span>Overview →</span></span></button>
+      </article>
+
+      <article class="rs-area t-device" id="focus-device">
+        <div class="rs-area-text">
+          <span class="rs-idx" aria-hidden="true">03</span>
+          <p class="bank-tag">Bank 2 · Device</p>
+          <h2>On-device LLM accelerators</h2>
+          <p class="rs-quote">Manage on-chip memory at runtime, not only at compile time.</p>
+          <p class="rs-body">Mobile NPUs have a few megabytes of SRAM and low-bandwidth LPDDR, while decoding alternates between compute- and I/O-bound phases. Static compiler tiling cannot follow this. I add lightweight hardware for fine-grained block allocation, preloading into idle bandwidth, and early reclamation.</p>
+          <div class="rs-chips">
+            <a class="rs-chip" href="publications.html#work-smooth" data-overview="smooth">SMOOTH <small>ISCA 2026</small></a>
+          </div>
+        </div>
+        <button class="rs-figure" type="button" data-overview="smooth" aria-label="SMOOTH overview"><img src="assets/images/papers/smooth.svg" alt="Bandwidth timelines: static tiling leaves bandwidth idle during compute phases; SMOOTH preloads weights into the idle windows and finishes decoding sooner." width="760" height="400" loading="lazy"><span class="rs-figure-cap"><span>SMOOTH · filling idle bandwidth</span><span>Overview →</span></span></button>
+      </article>
+
+      <article class="rs-area t-system flip" id="focus-system">
+        <div class="rs-area-text">
+          <span class="rs-idx" aria-hidden="true">04</span>
+          <p class="bank-tag">Bank 3 · System</p>
+          <h2>Efficient datacenter systems</h2>
+          <p class="rs-quote">Carry the same efficiency goals up to the server.</p>
+          <p class="rs-body">Beyond accelerators, I contribute to system work on shared execution for LLM inference on CXL near-data-processing systems, and on core management that saves energy for latency-critical cloud services.</p>
+        </div>
+        <div class="rs-cards">
+          <a class="rs-card" href="publications.html#ndpool"><p class="meta"><span class="venue">CAL</span><span>2026</span></p><h3>NDPool</h3><p>Shared execution for LLM inference on CXL near-data-processing systems.</p><b>3.7×<small>peak system throughput under equal SLOs</small></b></a>
+          <a class="rs-card" href="publications.html#ecocore" data-overview="ecocore"><p class="meta"><span class="venue">MICRO</span><span>2025</span></p><h3>EcoCore</h3><p>Joint core management for application threads and packet processing.</p><b>−11.7%<small>average energy (up to 20.3%), no SLO violations</small></b></a>
+        </div>
+      </article>
+    </section>
+
+    <section class="section" aria-labelledby="stack-h">
+      <div class="sec-head"><h2 id="stack-h">Across the stack</h2></div>
+      <div class="rs-stack">
+        <div class="rs-layer"><span class="rs-layer-n">L4</span><div><h3>LLM &amp; retrieval workloads</h3><p>PyTorch, Hugging Face, OPT / LLaMA / MoE, ANNS benchmarks</p></div><div class="rs-chips"><a class="rs-chip t-pim" href="publications.html#work-unipim">UniPIM</a><a class="rs-chip t-device" href="publications.html#work-smooth">SMOOTH</a><a class="rs-chip t-search" href="publications.html#work-sanns">S-ANNS</a></div></div>
+        <div class="rs-layer"><span class="rs-layer-n">L3</span><div><h3>Compression &amp; data layout</h3><p>Block pruning, bitmaps, Power-of-Two quantization</p></div><div class="rs-chips"><a class="rs-chip t-pim" href="publications.html#work-blockpim">BlockPIM</a><a class="rs-chip t-pim" href="publications.html#work-unipim">UniPIM</a><a class="rs-chip t-search" href="publications.html#work-sanns">S-ANNS</a></div></div>
+        <div class="rs-layer"><span class="rs-layer-n">L2</span><div><h3>PIM &amp; NPU microarchitecture</h3><p>Verilog RTL, synthesis</p></div><div class="rs-chips"><a class="rs-chip t-pim" href="publications.html#work-unipim">UniPIM</a><a class="rs-chip t-device" href="publications.html#work-smooth">SMOOTH</a><a class="rs-chip t-pim" href="publications.html#work-blockpim">BlockPIM</a></div></div>
+        <div class="rs-layer"><span class="rs-layer-n">L1</span><div><h3>Performance &amp; memory simulation</h3><p>LLMCompass, ScaleSim, Ramulator</p></div><div class="rs-chips"><a class="rs-chip t-device" href="publications.html#work-smooth">SMOOTH</a><a class="rs-chip t-pim" href="publications.html#work-unipim">UniPIM</a><a class="rs-chip t-search" href="publications.html#work-sanns">S-ANNS</a></div></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="method-h">
+      <div class="sec-head"><h2 id="method-h">How I work</h2></div>
+      <ol class="rs-flow">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-6 4 4 5-8"/></svg><h3>Profile real workloads</h3><p>Layer-level traces of LLM inference on real devices locate where memory, not compute, sets the pace.</p></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M8 11h6"/></svg><h3>Find the mismatch</h3><p>Pinpoint where a data format or memory plan fights how the hardware moves bytes.</p></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><path d="M14 6.5h3.5V10M10 17.5H6.5V14"/></svg><h3>Co-design layout &amp; hardware</h3><p>Reshape the data to the datapath; add only the logic the new layout needs.</p></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="1.5"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg><h3>Build &amp; validate</h3><p>Verilog RTL and synthesis for cost, cycle-level simulators for end-to-end speed and energy.</p></li>
+      </ol>
+    </section>
+
+    <section class="section" aria-label="Next steps">
+      <div class="rs-cta">
+        <div><h2>Read the papers</h2><p>Figures, key results and overviews for every publication.</p></div>
+        <div class="contact-btns"><a class="btn" href="publications.html">All publications →</a><a class="btn btn-ghost" href="assets/cv/seulki-kim-cv.pdf" target="_blank" rel="noopener">Download CV</a></div>
       </div>
     </section>
 
