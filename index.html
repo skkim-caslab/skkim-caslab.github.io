@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/home.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -35,206 +35,167 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="bar">
+<header class="masthead">
+  <div class="masthead-in">
     <a class="brand" href="index.html">Seulki Kim</a>
-    <nav class="site-nav" aria-label="Sections">
-      <a href="#about">About</a>
-      <a href="#work">Publications</a>
+    <nav aria-label="Site">
+      <a href="#publications">Publications</a>
       <a href="research.html">Research</a>
-      <a href="#experience">Experience</a>
-      <a href="#education">Education</a>
-      <a href="#honors">Honors</a>
-      <a href="#contact">Contact</a>
-      <a class="nav-all" href="publications.html">All publications →</a>
+      <a class="opt" href="#experience">Experience</a>
+      <a href="assets/cv/seulki-kim-cv.pdf" target="_blank" rel="noopener">CV</a>
     </nav>
   </div>
 </header>
 
-<main class="content" id="main">
-    <section class="section hero" id="about" aria-labelledby="about-h">
-      <div class="hero-photo"><img src="assets/images/profile.jpg" alt="Seulki Kim" width="746" height="960"></div>
-      <div class="hero-text">
-        <h1 id="about-h" class="hero-name">Seulki Kim <span lang="ko">김슬기</span></h1>
-        <p class="hero-role">Ph.D. Student, DGIST · Member of <a href="https://caslab-yonsei.github.io/" target="_blank" rel="noopener">CASLAB@Yonsei</a></p>
-        <p class="about-kicker">Memory-centric architecture for LLM inference and vector search</p>
-        <p class="hero-statement">I design hardware that brings computation to where the data lives.</p>
-        <p>My work makes <span class="hl t-pim">sparse LLMs run on processing-in-memory</span>, lets <span class="hl t-search">vector search stream from DRAM banks</span>, and helps <span class="hl t-device">on-device NPUs use every byte of on-chip memory</span>.</p>
-        <p>LLM decoding and billion-scale vector search are limited by memory bandwidth, not arithmetic. Compression and sparsity should cut that traffic, but their formats rarely match how memory hardware moves data. I co-design data layouts and the hardware that consumes them, so compressed and sparse data streams at full bandwidth.</p>
-        <div class="hero-links">
-          <a href="assets/cv/seulki-kim-cv.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>CV (PDF)</a>
-          <a href="mailto:skkim@dgist.ac.kr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>skkim@dgist.ac.kr</a>
-          <a href="https://github.com/skkim-caslab" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.3v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg>GitHub</a>
-          <a href="https://www.linkedin.com/in/seulkikim1/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
-          <a href="https://caslab-yonsei.github.io/members/seulki-kim/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>Lab profile</a>
-          <!-- <a href="https://scholar.google.com/citations?user=YOUR_ID" target="_blank" rel="noopener">Google Scholar</a> -->
-        </div>
-      </div>
-      <div class="areas" role="list" aria-label="Research areas">
-        <a class="area t-pim" role="listitem" href="research.html#focus-pim"><span class="area-label">PIM</span><span class="area-name">Processing-in-Memory for LLMs</span></a>
-        <a class="area t-search" role="listitem" href="research.html#focus-search"><span class="area-label">Search</span><span class="area-name">In-Memory Vector Search</span></a>
-        <a class="area t-device" role="listitem" href="research.html#focus-device"><span class="area-label">Device</span><span class="area-name">On-Device LLM Accelerators</span></a>
-        <a class="area t-system" role="listitem" href="research.html#focus-system"><span class="area-label">System</span><span class="area-name">Efficient Datacenter Systems</span></a>
-      </div>
+<div class="layout">
+  <aside class="sidebar" aria-label="Profile">
+    <img class="photo" src="assets/images/profile.jpg" alt="Seulki Kim" width="746" height="960">
+    <p class="name">Seulki Kim <span lang="ko">김슬기</span></p>
+    <p class="role">Ph.D. Student, DGIST<br>CASLAB@Yonsei</p>
+    <ul>
+      <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>Seoul, South Korea</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><a href="mailto:skkim@dgist.ac.kr">Email</a></li>
+      <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.3v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg><a href="https://github.com/skkim-caslab" target="_blank" rel="noopener">GitHub</a></li>
+      <li><svg viewBox="0 0 24 24" fill="#0a66c2" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><a href="https://www.linkedin.com/in/seulkikim1/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg><a href="assets/cv/seulki-kim-cv.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg><a href="https://caslab-yonsei.github.io/members/seulki-kim/" target="_blank" rel="noopener">Lab profile</a></li>
+    </ul>
+  </aside>
+
+  <main class="page" id="main">
+    <section id="about" aria-label="About">
+      <p>I am a Ph.D. student in the M.S.–Ph.D. integrated program in Electrical Engineering and Computer Science at <a href="https://www.dgist.ac.kr/" target="_blank" rel="noopener">DGIST</a>, advised by Prof. <a href="https://caslab-yonsei.github.io/" target="_blank" rel="noopener">Daehoon Kim</a> in the Computer Architecture and Systems Lab (<a href="https://caslab-yonsei.github.io/" target="_blank" rel="noopener">CASLAB</a>), which moved to Yonsei University in 2024. I am a recipient of the DGIST Presidential Fellowship.</p>
+      <p>I work on <b>memory-centric computer architecture for LLM inference and vector search</b>. LLM decoding and billion-scale vector search are limited by memory bandwidth, not arithmetic, and compressed or sparse formats rarely match how memory hardware moves data. I co-design data layouts and the hardware that consumes them: <b>sparse LLMs on processing-in-memory</b>, <b>vector search streamed from DRAM banks</b>, and <b>on-chip memory management for on-device NPUs</b>. My work spans workload profiling, cycle-level simulation, and Verilog RTL.</p>
+      <nav class="areas" aria-label="Research areas">
+        <a class="t-pim" href="research.html#focus-pim"><b>PIM</b>Processing-in-Memory for LLMs</a>
+        <a class="t-search" href="research.html#focus-search"><b>Search</b>In-Memory Vector Search</a>
+        <a class="t-device" href="research.html#focus-device"><b>Device</b>On-Device LLM Accelerators</a>
+        <a class="t-system" href="research.html#focus-system"><b>System</b>Efficient Datacenter Systems</a>
+      </nav>
     </section>
 
-    <section class="section" id="work" aria-labelledby="work-h">
-      <div class="sec-head"><h2 id="work-h">Publications</h2><a class="more" href="publications.html">All publications →</a></div>
-      <ol class="plist">
+    <section id="news" aria-labelledby="news-h">
+      <h2 id="news-h">News</h2>
+      <ul class="news">
+        <li><b>Dec 2026</b><span>Open-sourced <a href="https://github.com/skkim-caslab/UniPIM" target="_blank" rel="noopener">UniPIM</a> (pruning code, simulator, RTL).</span></li>
+        <li><b>Nov 2026</b><span>UniPIM accepted to <a href="https://caslab-yonsei.github.io/publications/hpca27-skim/" target="_blank" rel="noopener">HPCA 2027</a>.</span></li>
+        <li><b>2026</b><span>S-ANNS, BlockPIM, CABIN and NDPool published in IEEE CAL.</span></li>
+        <li><b>2026</b><span>Serving as a reviewer for IEEE TCAD.</span></li>
+        <li><b>Mar 2026</b><span>SMOOTH accepted to <a href="https://caslab-yonsei.github.io/publications/isca26-skim/" target="_blank" rel="noopener">ISCA 2026</a>.</span></li>
+        <li><b>Jul 2025</b><span>EcoCore accepted to <a href="https://caslab-yonsei.github.io/publications/micro25-gpark/" target="_blank" rel="noopener">MICRO 2025</a>.</span></li>
+        <li><b>Mar 2025</b><span>Filed a KR patent application with Samsung Electronics.</span></li>
+      </ul>
+    </section>
+
+    <section id="publications" aria-labelledby="pubs-h">
+      <h2 id="pubs-h">Publications</h2>
+      <ul class="pubs">
         <li class="t-pim">
-          <p class="plist-title"><span class="tier tier-top">Top-tier</span> <a class="plist-main" href="publications.html#work-unipim">UniPIM: Hardware-Aligned Sparse LLM Inference for All-Bank Processing-in-Memory</a> <a class="plist-link" href="https://caslab-yonsei.github.io/publications/hpca27-skim/" target="_blank" rel="noopener">[Project]</a></p>
-          <p class="plist-authors"><span class="me">Seulki Kim</span>, Yewon Jang, Yunhyeong Jeon, Kyeonghyeon Ryu, Daehoon Kim</p>
-          <p class="plist-venue">IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2027</p>
+          <div class="pub-title">UniPIM: Hardware-Aligned Sparse LLM Inference for All-Bank Processing-in-Memory <span class="pub-links"><a href="https://caslab-yonsei.github.io/publications/hpca27-skim/" target="_blank" rel="noopener">[project]</a> <a href="https://github.com/skkim-caslab/UniPIM" target="_blank" rel="noopener">[code]</a></span></div>
+          <div class="pub-authors"><b>Seulki Kim</b>, Yewon Jang, Yunhyeong Jeon, Kyeonghyeon Ryu, Daehoon Kim</div>
+          <div class="pub-venue"><span class="v">HPCA</span><span>2027 · to appear</span><span class="tier tier-top">Top-tier</span><span class="role">First author</span></div>
         </li>
         <li class="t-device">
-          <p class="plist-title"><span class="tier tier-top">Top-tier</span> <a class="plist-main" href="publications.html#work-smooth">SMOOTH: Hardware-Assisted Fine-Grained On-Chip Memory Management for Efficient On-Device LLM Inference</a> <a class="plist-link" href="https://doi.org/10.1109/ISCA66397.2026.00057" target="_blank" rel="noopener">[DOI]</a> <a class="plist-link" href="https://caslab-yonsei.github.io/publications/isca26-skim/" target="_blank" rel="noopener">[Project]</a> <a class="plist-link" href="https://github.com/skkim-caslab/SMOOTH" target="_blank" rel="noopener">[Code]</a></p>
-          <p class="plist-authors"><span class="me">Seulki Kim</span>, Bokyeong Kim, Kyeonghyeon Ryu, Yeji Jung, Hwanjun Lee, Sungju Kim, Yunhyeong Jeon, Daehoon Kim</p>
-          <p class="plist-venue">IEEE/ACM International Symposium on Computer Architecture (ISCA), 2026</p>
+          <div class="pub-title">SMOOTH: Hardware-Assisted Fine-Grained On-Chip Memory Management for Efficient On-Device LLM Inference <span class="pub-links"><a href="https://doi.org/10.1109/ISCA66397.2026.00057" target="_blank" rel="noopener">[paper]</a> <a href="https://caslab-yonsei.github.io/publications/isca26-skim/" target="_blank" rel="noopener">[project]</a> <a href="https://github.com/skkim-caslab/SMOOTH" target="_blank" rel="noopener">[code]</a></span></div>
+          <div class="pub-authors"><b>Seulki Kim</b>, Bokyeong Kim, Kyeonghyeon Ryu, Yeji Jung, Hwanjun Lee, Sungju Kim, Yunhyeong Jeon, Daehoon Kim</div>
+          <div class="pub-venue"><span class="v">ISCA</span><span>2026</span><span class="tier tier-top">Top-tier</span><span class="role">First author</span></div>
+          <div class="pub-ae" aria-label="Artifact evaluation badges"><span class="ae-label">Artifact</span><span class="ae ae-av">Available</span><span class="ae ae-fn">Functional</span><span class="ae ae-rp">Reproduced</span></div>
         </li>
         <li class="t-search">
-          <p class="plist-title"><span class="tier tier-sci">SCI</span> <a class="plist-main" href="publications.html#work-sanns">S-ANNS: Energy-Efficient Approximate Nearest Neighbor Search via Shift-Based PIM Architecture</a> <a class="plist-link" href="https://doi.org/10.1109/LCA.2026.3743912" target="_blank" rel="noopener">[DOI]</a> <a class="plist-link" href="https://caslab-yonsei.github.io/publications/cal26-2-skim/" target="_blank" rel="noopener">[Project]</a> <a class="plist-link" href="https://github.com/skkim-caslab/BlockPIM" target="_blank" rel="noopener">[Code]</a></p>
-          <p class="plist-authors"><span class="me">Seulki Kim*</span>, Yewon Jang*, Minho Kim, Daehoon Kim <span class="note">(* co-first author)</span></p>
-          <p class="plist-venue">IEEE Computer Architecture Letters (CAL), 2026</p>
+          <div class="pub-title">S-ANNS: Energy-Efficient Approximate Nearest Neighbor Search via Shift-Based PIM Architecture <span class="pub-links"><a href="https://doi.org/10.1109/LCA.2026.3743912" target="_blank" rel="noopener">[paper]</a> <a href="https://caslab-yonsei.github.io/publications/cal26-2-skim/" target="_blank" rel="noopener">[project]</a> <a href="https://github.com/skkim-caslab/S-ANNS" target="_blank" rel="noopener">[code]</a></span></div>
+          <div class="pub-authors"><b>Seulki Kim*</b>, Yewon Jang*, Minho Kim, Daehoon Kim (*: equal contribution)</div>
+          <div class="pub-venue"><span class="v">IEEE CAL</span><span>2026</span><span class="tier tier-sci">SCI</span><span class="role">Co-first author</span></div>
         </li>
         <li class="t-pim">
-          <p class="plist-title"><span class="tier tier-sci">SCI</span> <a class="plist-main" href="publications.html#work-blockpim">BlockPIM: Enabling Sparse LLM Inference on Dense PIM Architectures</a> <a class="plist-link" href="https://doi.org/10.1109/LCA.2026.3715204" target="_blank" rel="noopener">[DOI]</a> <a class="plist-link" href="https://caslab-yonsei.github.io/publications/cal26-skim/" target="_blank" rel="noopener">[Project]</a> <a class="plist-link" href="https://github.com/skkim-caslab/S-ANNS" target="_blank" rel="noopener">[Code]</a></p>
-          <p class="plist-authors"><span class="me">Seulki Kim</span>, Yewon Jang, Yunhyeong Jeon, Kyeonghyeon Ryu, Daehoon Kim</p>
-          <p class="plist-venue">IEEE Computer Architecture Letters (CAL), 2026</p>
+          <div class="pub-title">BlockPIM: Enabling Sparse LLM Inference on Dense PIM Architectures <span class="pub-links"><a href="https://doi.org/10.1109/LCA.2026.3715204" target="_blank" rel="noopener">[paper]</a> <a href="https://caslab-yonsei.github.io/publications/cal26-skim/" target="_blank" rel="noopener">[project]</a> <a href="https://github.com/skkim-caslab/BlockPIM" target="_blank" rel="noopener">[code]</a></span></div>
+          <div class="pub-authors"><b>Seulki Kim</b>, Yewon Jang, Yunhyeong Jeon, Kyeonghyeon Ryu, Daehoon Kim</div>
+          <div class="pub-venue"><span class="v">IEEE CAL</span><span>2026</span><span class="tier tier-sci">SCI</span><span class="role">First author</span></div>
         </li>
         <li class="t-search">
-          <p class="plist-title"><span class="tier tier-sci">SCI</span> <a class="plist-main" href="publications.html#cabin">CABIN: Cluster-Aware Hybrid In-Memory Execution for Accelerating Billion-Scale ANNS</a> <a class="plist-link" href="https://doi.org/10.1109/LCA.2026.3753661" target="_blank" rel="noopener">[DOI]</a> <a class="plist-link" href="https://caslab-yonsei.github.io/publications/cal26-mkim/" target="_blank" rel="noopener">[Project]</a></p>
-          <p class="plist-authors">Minho Kim, Yunhyeong Jeon, <span class="me">Seulki Kim</span>, Daehoon Kim</p>
-          <p class="plist-venue">IEEE Computer Architecture Letters (CAL), 2026</p>
+          <div class="pub-title">CABIN: Cluster-Aware Hybrid In-Memory Execution for Accelerating Billion-Scale ANNS <span class="pub-links"><a href="https://doi.org/10.1109/LCA.2026.3753661" target="_blank" rel="noopener">[paper]</a> <a href="https://caslab-yonsei.github.io/publications/cal26-mkim/" target="_blank" rel="noopener">[project]</a></span></div>
+          <div class="pub-authors">Minho Kim, Yunhyeong Jeon, <b>Seulki Kim</b>, Daehoon Kim</div>
+          <div class="pub-venue"><span class="v">IEEE CAL</span><span>2026</span><span class="tier tier-sci">SCI</span></div>
         </li>
         <li class="t-system">
-          <p class="plist-title"><span class="tier tier-sci">SCI</span> <a class="plist-main" href="publications.html#ndpool">NDPool: Correctness-Preserving Shared Execution for Efficient LLM Inference on CXL-NDP Systems</a> <a class="plist-link" href="https://doi.org/10.1109/LCA.2026.3702973" target="_blank" rel="noopener">[DOI]</a> <a class="plist-link" href="https://caslab-yonsei.github.io/publications/cal26-yjung/" target="_blank" rel="noopener">[Project]</a></p>
-          <p class="plist-authors">Yeji Jung, Hwanjun Lee, Sungju Kim, <span class="me">Seulki Kim</span>, Yunhyeong Jeon, Daehoon Kim</p>
-          <p class="plist-venue">IEEE Computer Architecture Letters (CAL), 2026</p>
+          <div class="pub-title">NDPool: Correctness-Preserving Shared Execution for Efficient LLM Inference on CXL-NDP Systems <span class="pub-links"><a href="https://doi.org/10.1109/LCA.2026.3702973" target="_blank" rel="noopener">[paper]</a> <a href="https://caslab-yonsei.github.io/publications/cal26-yjung/" target="_blank" rel="noopener">[project]</a></span></div>
+          <div class="pub-authors">Yeji Jung, Hwanjun Lee, Sungju Kim, <b>Seulki Kim</b>, Yunhyeong Jeon, Daehoon Kim</div>
+          <div class="pub-venue"><span class="v">IEEE CAL</span><span>2026</span><span class="tier tier-sci">SCI</span></div>
         </li>
         <li class="t-system">
-          <p class="plist-title"><span class="tier tier-top">Top-tier</span> <a class="plist-main" href="publications.html#ecocore">EcoCore: Dynamic Core Management for Improving Energy Efficiency in Latency-Critical Applications</a> <a class="plist-link" href="https://doi.org/10.1145/3725843.3756021" target="_blank" rel="noopener">[DOI]</a> <a class="plist-link" href="https://caslab-yonsei.github.io/publications/micro25-gpark/" target="_blank" rel="noopener">[Project]</a></p>
-          <p class="plist-authors">Gyeongseo Park, Minho Kim, Ki-Dong Kang, Yunhyeong Jeon, <span class="me">Seulki Kim</span>, Daehoon Kim</p>
-          <p class="plist-venue">IEEE/ACM International Symposium on Microarchitecture (MICRO), 2025</p>
+          <div class="pub-title">EcoCore: Dynamic Core Management for Improving Energy Efficiency in Latency-Critical Applications <span class="pub-links"><a href="https://doi.org/10.1145/3725843.3756021" target="_blank" rel="noopener">[paper]</a> <a href="https://caslab-yonsei.github.io/publications/micro25-gpark/" target="_blank" rel="noopener">[project]</a></span></div>
+          <div class="pub-authors">Gyeongseo Park, Minho Kim, Ki-Dong Kang, Yunhyeong Jeon, <b>Seulki Kim</b>, Daehoon Kim</div>
+          <div class="pub-venue"><span class="v">MICRO</span><span>2025</span><span class="tier tier-top">Top-tier</span></div>
         </li>
-      </ol>
+      </ul>
+      <p class="more"><a href="publications.html">Paper summaries and figures →</a></p>
     </section>
 
-    <section class="section" id="patents" aria-labelledby="patents-h">
-      <div class="sec-head"><h2 id="patents-h">Patents</h2></div>
-      <div class="entries">
-        <div class="entry">
-          <div class="entry-head"><strong>Electronic Device and Control Method Thereof</strong><span class="entry-date">Mar 2025</span></div>
-          <p class="entry-sub">Bokyeong Kim, Daehoon Kim, <span class="me">Seulki Kim</span></p>
-          <p class="entry-sub">KR Patent Application 10-2025-0032138 · Samsung Electronics &amp; DGIST</p>
-        </div>
-      </div>
+    <section id="patents" aria-labelledby="patents-h">
+      <h2 id="patents-h">Patents</h2>
+      <ul class="entries">
+        <li><span class="what">Electronic Device and Control Method Thereof</span><span class="when">Mar 2025</span><span class="sub">Bokyeong Kim, Daehoon Kim, <b>Seulki Kim</b> · KR Patent Application 10-2025-0032138 · Samsung Electronics &amp; DGIST</span></li>
+      </ul>
     </section>
 
-    <section class="section" id="experience" aria-labelledby="experience-h">
-      <div class="sec-head"><h2 id="experience-h">Experience</h2></div>
-      <div class="entries">
-        <div class="entry">
-          <div class="entry-head"><strong>Graduate Researcher</strong><span class="entry-date">Mar 2020 – Present</span></div>
-          <p class="entry-sub">Computer Architecture and Systems Lab (CASLAB) · Advisor: Prof. Daehoon Kim</p>
-          <p class="entry-sub">Yonsei University, Seoul (Sep 2024 – Present) · DGIST, Daegu (Mar 2020 – Aug 2024)</p>
-        </div>
-        <div class="entry">
-          <div class="entry-head"><strong>Cloud Architect Intern</strong><span class="entry-date">Jul 2022 – Aug 2022</span></div>
-          <p class="entry-sub">LG CNS</p>
-        </div>
-        <div class="entry">
-          <div class="entry-head"><strong>Undergraduate Research Intern</strong><span class="entry-date">2019</span></div>
-          <p class="entry-sub">Computer Architecture and Systems Lab (CASLAB), DGIST</p>
-          <p class="entry-sub">Data-Intensive Computing Systems Laboratory (Data Lab), DGIST</p>
-        </div>
-        <div class="entry">
-          <div class="entry-head"><strong>Undergraduate Group Research Program (UGRP)</strong><span class="entry-date">2019</span></div>
-          <p class="entry-sub">Personalized AI for improving computer work efficiency · with Prof. Min-Soo Kim, DGIST</p>
-        </div>
-        <div class="entry">
-          <div class="entry-head"><strong>Industry Intern</strong><span class="entry-date">Dec 2018 – Feb 2019</span></div>
-          <p class="entry-sub">SYSOFT Co., Ltd. · Company-University Cooperation (CUop) Program, DGIST</p>
-        </div>
-        <div class="entry">
-          <div class="entry-head"><strong>World Friends ICT Volunteer</strong><span class="entry-date">2018</span></div>
-          <p class="entry-sub">Ghana</p>
-        </div>
-        <div class="entry">
-          <div class="entry-head"><strong>Industry Intern</strong><span class="entry-date">Jan 2018 – Feb 2018</span></div>
-          <p class="entry-sub">B2WIN Partners Co., Ltd., Seoul · LAB-to-Market Pre-Seeding Internship Program, DGIST</p>
-        </div>
-      </div>
+    <section id="experience" aria-labelledby="experience-h">
+      <h2 id="experience-h">Work Experience</h2>
+      <ul class="entries">
+        <li><span class="what">Graduate Researcher, CASLAB</span><span class="when">Mar 2020 – Present</span><span class="sub">Yonsei University, Seoul (Sep 2024 – Present) · DGIST, Daegu (Mar 2020 – Aug 2024) · Advisor: Prof. Daehoon Kim</span></li>
+        <li><span class="what">Cloud Architect Intern, LG CNS</span><span class="when">Jul 2022 – Aug 2022</span></li>
+        <li><span class="what">Undergraduate Research Intern</span><span class="when">2019</span><span class="sub">CASLAB and Data-Intensive Computing Systems Lab (Data Lab), DGIST</span></li>
+        <li><span class="what">Undergraduate Group Research Program (UGRP)</span><span class="when">2019</span><span class="sub">Personalized AI for improving computer work efficiency · with Prof. Min-Soo Kim, DGIST</span></li>
+        <li><span class="what">Industry Intern, SYSOFT Co., Ltd.</span><span class="when">Dec 2018 – Feb 2019</span><span class="sub">Company-University Cooperation (CUop) Program, DGIST</span></li>
+        <li><span class="what">World Friends ICT Volunteer, Ghana</span><span class="when">2018</span></li>
+        <li><span class="what">Industry Intern, B2WIN Partners Co., Ltd.</span><span class="when">Jan 2018 – Feb 2018</span><span class="sub">LAB-to-Market Pre-Seeding Internship Program, DGIST</span></li>
+      </ul>
     </section>
 
-    <section class="section" id="education" aria-labelledby="education-h">
-      <div class="sec-head"><h2 id="education-h">Education</h2></div>
-      <div class="entries">
-        <div class="entry">
-          <div class="entry-head"><strong>M.S.–Ph.D. Integrated Program, Electrical Engineering and Computer Science</strong><span class="entry-date">Mar 2020 – Present</span></div>
-          <p class="entry-sub">DGIST, Daegu · Advisor: Prof. Daehoon Kim</p>
-        </div>
-        <div class="entry">
-          <div class="entry-head"><strong>B.S., School of Undergraduate Studies (Convergence Engineering)</strong><span class="entry-date">Mar 2016 – Feb 2020</span></div>
-          <p class="entry-sub">DGIST, Daegu</p>
-        </div>
-        <div class="entry">
-          <div class="entry-head"><strong>Summer Session</strong><span class="entry-date">Summer 2017</span></div>
-          <p class="entry-sub">University of California, Berkeley</p>
-        </div>
-      </div>
+    <section id="education" aria-labelledby="education-h">
+      <h2 id="education-h">Education</h2>
+      <ul class="entries">
+        <li><span class="what">M.S.–Ph.D. Integrated Program, Electrical Engineering and Computer Science, DGIST</span><span class="when">Mar 2020 – Present</span><span class="sub">Advisor: Prof. Daehoon Kim</span></li>
+        <li><span class="what">B.S., School of Undergraduate Studies (Convergence Engineering), DGIST</span><span class="when">Mar 2016 – Feb 2020</span></li>
+        <li><span class="what">Summer Session, University of California, Berkeley</span><span class="when">Summer 2017</span></li>
+      </ul>
     </section>
 
-    <section class="section" id="activities" aria-labelledby="activities-h">
-      <div class="sec-head"><h2 id="activities-h">Academic Activities</h2></div>
-      <h3 class="sub-head">Academic Service</h3>
-      <div class="lines">
-        <div class="entry-line"><span>Reviewer, IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)</span><span class="entry-date">2026</span></div>
-      </div>
-      <h3 class="sub-head sub-head-gap">Teaching Assistant</h3>
-      <div class="lines">
-        <div class="entry-line"><span>Advanced Computer Architecture, DGIST</span><span class="entry-date">Fall 2022</span></div>
-        <div class="entry-line"><span>Multivariable Calculus, DGIST</span><span class="entry-date">Fall 2020</span></div>
-      </div>
+    <section id="honors" aria-labelledby="honors-h">
+      <h2 id="honors-h">Honors and Awards</h2>
+      <ul class="entries">
+        <li><span class="what">DGIST Presidential Fellowship (DPF)</span><span class="when">Mar 2020 – Feb 2025</span></li>
+        <li><span class="what">Government Scholarship (Graduate), DGIST</span><span class="when">Mar 2020 – Present</span></li>
+        <li><span class="what">Government Scholarship (Undergraduate), DGIST</span><span class="when">Mar 2016 – Feb 2020</span></li>
+        <li><span class="what">Academic Excellence Scholarship, DGIST</span><span class="when">Mar 2019</span></li>
+        <li><span class="what">International Student Creative Car Competition: Excellence Award (creative technology), Bronze Prize (autonomous driving race)</span><span class="when">May 2018</span></li>
+        <li><span class="what">Grand Prize, DGIST Technology Startup Competition</span><span class="when">Nov 2017</span></li>
+      </ul>
     </section>
 
-    <section class="section" id="honors" aria-labelledby="honors-h">
-      <div class="sec-head"><h2 id="honors-h">Honors &amp; Funding</h2></div>
-      <div class="lines">
-        <div class="entry-line"><span>DGIST Presidential Fellowship (DPF)</span><span class="entry-date">Mar 2020 – Feb 2025</span></div>
-        <div class="entry-line"><span>Government Scholarship (Graduate), DGIST</span><span class="entry-date">Mar 2020 – Present</span></div>
-        <div class="entry-line"><span>Government Scholarship (Undergraduate), DGIST</span><span class="entry-date">Mar 2016 – Feb 2020</span></div>
-        <div class="entry-line"><span>Academic Excellence Scholarship, DGIST</span><span class="entry-date">Mar 2019</span></div>
-        <div class="entry-line"><span>International Student Creative Car Competition: Excellence Award (creative technology), Bronze Prize (autonomous driving race)</span><span class="entry-date">May 2018</span></div>
-        <div class="entry-line"><span>Grand Prize, DGIST Technology Startup Competition</span><span class="entry-date">Nov 2017</span></div>
-      </div>
+    <section id="service" aria-labelledby="service-h">
+      <h2 id="service-h">Academic Services</h2>
+      <h3>Reviewer</h3>
+      <ul class="entries">
+        <li><span class="what">IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD)</span><span class="when">2026</span></li>
+      </ul>
+      <h3>Teaching Assistant</h3>
+      <ul class="entries">
+        <li><span class="what">Advanced Computer Architecture, DGIST</span><span class="when">Fall 2022</span></li>
+        <li><span class="what">Multivariable Calculus, DGIST</span><span class="when">Fall 2020</span></li>
+      </ul>
     </section>
 
-    <section class="section" id="skills" aria-labelledby="skills-h">
-      <div class="sec-head"><h2 id="skills-h">Technical Skills</h2></div>
-      <dl class="spec">
-          <div><dt>Hardware design</dt><dd>Verilog RTL, logic synthesis, PIM architecture, NPU / accelerator design</dd></div>
-          <div><dt>Simulation</dt><dd>LLMCompass, ScaleSim, Ramulator, cycle-accurate modeling</dd></div>
-          <div><dt>ML workloads</dt><dd>PyTorch, Hugging Face, LLM pruning (SparseGPT, Wanda), quantization, ANNS / vector DB</dd></div>
-          <div><dt>Languages</dt><dd>Python, Verilog</dd></div>
-      </dl>
+    <section id="skills" aria-labelledby="skills-h">
+      <h2 id="skills-h">Technical Skills</h2>
+      <ul class="entries">
+        <li><span class="sub"><b>Hardware design</b> · Verilog RTL, logic synthesis, PIM architecture, NPU / accelerator design</span></li>
+        <li><span class="sub"><b>Simulation</b> · LLMCompass, ScaleSim, Ramulator, cycle-accurate modeling</span></li>
+        <li><span class="sub"><b>ML workloads</b> · PyTorch, Hugging Face, LLM pruning (SparseGPT, Wanda), quantization, ANNS / vector DB</span></li>
+        <li><span class="sub"><b>Languages</b> · Python, Verilog</span></li>
+      </ul>
     </section>
 
-    <section class="section" id="contact" aria-labelledby="contact-h">
-      <div class="sec-head"><h2 id="contact-h">Contact</h2></div>
-      <div class="contact">
-        <a class="contact-mail" href="mailto:skkim@dgist.ac.kr">skkim@dgist.ac.kr</a>
-        <div class="contact-btns"><a class="btn" href="mailto:skkim@dgist.ac.kr">Send an email</a>
-        <a class="btn btn-ghost" href="assets/cv/seulki-kim-cv.pdf" target="_blank" rel="noopener">Download CV</a>
-        <a class="btn btn-ghost" href="https://www.linkedin.com/in/seulkikim1/" target="_blank" rel="noopener">LinkedIn</a></div>
-      </div>
-    </section>
-
-    <footer class="site-footer">
-      <span>© 2026 Seulki Kim</span>
-      <span>Updated <time datetime="2026-11">November 2026</time></span>
-    </footer>
-</main>
-
-<script src="assets/js/site.js"></script>
+    <footer class="footer">© 2026 Seulki Kim · Updated <time datetime="2026-12">December 2026</time></footer>
+  </main>
+</div>
 </body>
 </html>

@@ -298,3 +298,11 @@ button { font: inherit; color: inherit; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* Artifact evaluation badges */
+.pub-ae { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; margin-top: 8px; font: 500 11px/1.6 var(--mono); letter-spacing: .04em; text-transform: uppercase; }
+.pub-ae .ae-label { color: var(--muted); margin-right: 2px; }
+.ae { padding: 0 7px; border-radius: 3px; border: 1px solid currentColor; }
+.ae-av { color: #15803d; background: #effaf3; }
+.ae-fn { color: #b91c1c; background: #fdf1f1; }
+.ae-rp { color: #1d4ed8; background: #eff4ff; }

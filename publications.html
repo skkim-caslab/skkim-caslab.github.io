@@ -19,12 +19,11 @@
     <a class="brand" href="index.html">Seulki Kim</a>
     <nav class="site-nav" aria-label="Sections">
       <a href="index.html#about">About</a>
-      <a href="index.html#work">Publications</a>
+      <a href="index.html#publications">Publications</a>
       <a href="research.html">Research</a>
       <a href="index.html#experience">Experience</a>
       <a href="index.html#education">Education</a>
       <a href="index.html#honors">Honors</a>
-      <a href="index.html#contact">Contact</a>
       <a class="nav-all" href="publications.html" aria-current="page">All publications →</a>
     </nav>
   </div>
@@ -49,7 +48,7 @@
           <div class="stats"><div class="stat"><b>1.29×</b><span>decode throughput vs quantized dense PIM</span></div><div class="stat"><b>2.1×</b><span>vs SparsePIM</span></div><div class="stat"><b>2.7×</b><span>vs NPU</span></div></div>
           <p class="stat-note">Up to 62% compression vs FP16 on OPT-6.7B · 7–23% lower energy than dense PIM</p>
           <div class="work-foot">
-            <div class="links"><button class="primary-link" type="button" data-overview="unipim">Overview</button><a href="https://caslab-yonsei.github.io/publications/hpca27-skim/" target="_blank" rel="noopener">Project</a></div>
+            <div class="links"><button class="primary-link" type="button" data-overview="unipim">Overview</button><a href="https://caslab-yonsei.github.io/publications/hpca27-skim/" target="_blank" rel="noopener">Project</a><a href="https://github.com/skkim-caslab/UniPIM" target="_blank" rel="noopener">Code</a></div>
             <ul class="tags"><li>Processing-in-Memory</li><li>Sparse LLM</li><li>KV Cache</li><li>RTL</li></ul>
           </div>
         </div>
@@ -60,6 +59,7 @@
           <p class="meta"><span class="venue">ISCA</span><span class="tier tier-top">Top-tier</span><span>2026</span><span>First author</span></p>
           <h3 class="work-title">SMOOTH</h3>
           <p class="work-sub">Hardware-Assisted Fine-Grained On-Chip Memory Management for Efficient On-Device LLM Inference</p>
+          <p class="pub-ae" aria-label="Artifact evaluation badges"><span class="ae-label">Artifact</span><span class="ae ae-av">Available</span><span class="ae ae-fn">Functional</span><span class="ae ae-rp">Reproduced</span></p>
           <p class="work-teaser">Decoding leaves DRAM bandwidth idle in short bursts; SMOOTH fills them by managing the NPU scratchpad at runtime.</p>
           <div class="stats"><div class="stat"><b>−59.2%</b><span>Time-to-First-Token</span></div><div class="stat"><b>−73.0%</b><span>Time-to-Last-Token</span></div><div class="stat"><b>−51.2%</b><span>energy (average)</span></div></div>
           <p class="stat-note">Best-case reductions vs prior baselines on memory-constrained mobile SoCs</p>
@@ -78,7 +78,7 @@
           <p class="work-teaser">Database vectors never change, so S-ANNS does the multiplier’s recoding offline and the PIM only shifts and adds.</p>
           <div class="stats"><div class="stat"><b>1.4–1.9×</b><span>search throughput at 0.3–0.7× footprint</span></div><div class="stat"><b>−49.4%</b><span>PE area vs FP32 MAC</span></div><div class="stat"><b>−58.9%</b><span>PE power vs FP32 MAC</span></div></div>
           <div class="work-foot">
-            <div class="links"><button class="primary-link" type="button" data-overview="sanns">Overview</button><a href="https://doi.org/10.1109/LCA.2026.3743912" target="_blank" rel="noopener">DOI</a><a href="https://caslab-yonsei.github.io/publications/cal26-2-skim/" target="_blank" rel="noopener">Project</a><a href="https://github.com/skkim-caslab/BlockPIM" target="_blank" rel="noopener">Code</a></div>
+            <div class="links"><button class="primary-link" type="button" data-overview="sanns">Overview</button><a href="https://doi.org/10.1109/LCA.2026.3743912" target="_blank" rel="noopener">DOI</a><a href="https://caslab-yonsei.github.io/publications/cal26-2-skim/" target="_blank" rel="noopener">Project</a><a href="https://github.com/skkim-caslab/S-ANNS" target="_blank" rel="noopener">Code</a></div>
             <ul class="tags"><li>Vector Search</li><li>RAG</li><li>Processing-in-Memory</li><li>PoT Quantization</li></ul>
           </div>
         </div>
@@ -92,7 +92,7 @@
           <p class="work-teaser">Pruning aligned to the PIM’s 32-byte I/O lets sparse LLMs run on the dense pipeline with only a bitmap as metadata.</p>
           <div class="stats"><div class="stat"><b>3.6×</b><span>speedup vs sparse PIM</span></div><div class="stat"><b>8.0×</b><span>speedup vs NPU</span></div><div class="stat"><b>−95.2%</b><span>energy vs NPU</span></div></div>
           <div class="work-foot">
-            <div class="links"><button class="primary-link" type="button" data-overview="blockpim">Overview</button><a href="https://doi.org/10.1109/LCA.2026.3715204" target="_blank" rel="noopener">DOI</a><a href="https://caslab-yonsei.github.io/publications/cal26-skim/" target="_blank" rel="noopener">Project</a><a href="https://github.com/skkim-caslab/S-ANNS" target="_blank" rel="noopener">Code</a></div>
+            <div class="links"><button class="primary-link" type="button" data-overview="blockpim">Overview</button><a href="https://doi.org/10.1109/LCA.2026.3715204" target="_blank" rel="noopener">DOI</a><a href="https://caslab-yonsei.github.io/publications/cal26-skim/" target="_blank" rel="noopener">Project</a><a href="https://github.com/skkim-caslab/BlockPIM" target="_blank" rel="noopener">Code</a></div>
             <ul class="tags"><li>Processing-in-Memory</li><li>Pruning</li><li>Sparse LLM</li></ul>
           </div>
         </div>
@@ -122,7 +122,7 @@
           <p class="pub-venue">IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2027</p>
           <p class="pub-summary">Bitmap-based block layout and all-bank-balanced pruning let commercial bank-level PIM benefit from sparse weights and KV caches without index metadata or extra scheduling hardware.</p>
           <p class="pub-result">Up to 1.29× decode throughput over quantized dense PIM and 2.1× over SparsePIM</p>
-          <div class="work-foot"><div class="links"><button class="primary-link" type="button" data-overview="unipim">Overview</button><a href="https://caslab-yonsei.github.io/publications/hpca27-skim/" target="_blank" rel="noopener">Project</a></div><ul class="tags"><li>Processing-in-Memory</li><li>Sparse LLM</li><li>KV Cache</li></ul></div>
+          <div class="work-foot"><div class="links"><button class="primary-link" type="button" data-overview="unipim">Overview</button><a href="https://caslab-yonsei.github.io/publications/hpca27-skim/" target="_blank" rel="noopener">Project</a><a href="https://github.com/skkim-caslab/UniPIM" target="_blank" rel="noopener">Code</a></div><ul class="tags"><li>Processing-in-Memory</li><li>Sparse LLM</li><li>KV Cache</li></ul></div>
         </article>
         </div>
       </section>
@@ -135,6 +135,7 @@
           <h3 class="pub-title"><button type="button" data-overview="smooth">SMOOTH: Hardware-Assisted Fine-Grained On-Chip Memory Management for Efficient On-Device LLM Inference</button></h3>
           <p class="pub-authors"><strong>Seulki Kim</strong>, Bokyeong Kim, Kyeonghyeon Ryu, Yeji Jung, Hwanjun Lee, Sungju Kim, Yunhyeong Jeon, Daehoon Kim</p>
           <p class="pub-venue">IEEE/ACM International Symposium on Computer Architecture (ISCA), 2026</p>
+          <p class="pub-ae" aria-label="Artifact evaluation badges"><span class="ae-label">Artifact</span><span class="ae ae-av">Available</span><span class="ae ae-fn">Functional</span><span class="ae ae-rp">Reproduced</span></p>
           <p class="pub-summary">Hardware-assisted, block-level scratchpad management that preloads weights into idle DRAM bandwidth and reclaims dead buffers early on mobile NPUs.</p>
           <p class="pub-result">Up to 59.2% lower TTFT and 73.0% lower TTLT</p>
           <div class="work-foot"><div class="links"><button class="primary-link" type="button" data-overview="smooth">Overview</button><a href="https://doi.org/10.1109/ISCA66397.2026.00057" target="_blank" rel="noopener">DOI</a><a href="https://caslab-yonsei.github.io/publications/isca26-skim/" target="_blank" rel="noopener">Project</a><a href="https://github.com/skkim-caslab/SMOOTH" target="_blank" rel="noopener">Code</a></div><ul class="tags"><li>NPU</li><li>On-Device LLM</li><li>Scratchpad Memory</li></ul></div>
@@ -146,7 +147,7 @@
           <p class="pub-venue">IEEE Computer Architecture Letters (CAL), 2026</p>
           <p class="pub-summary">Power-of-Two quantization stored in DRAM turns ANNS distance computation into shift-and-add on bank-level PIM, without multipliers or lookup tables.</p>
           <p class="pub-result">1.4–1.9× search throughput at 0.3–0.7× the footprint</p>
-          <div class="work-foot"><div class="links"><button class="primary-link" type="button" data-overview="sanns">Overview</button><a href="https://doi.org/10.1109/LCA.2026.3743912" target="_blank" rel="noopener">DOI</a><a href="https://caslab-yonsei.github.io/publications/cal26-2-skim/" target="_blank" rel="noopener">Project</a><a href="https://github.com/skkim-caslab/BlockPIM" target="_blank" rel="noopener">Code</a></div><ul class="tags"><li>Vector Search</li><li>Processing-in-Memory</li><li>Quantization</li></ul></div>
+          <div class="work-foot"><div class="links"><button class="primary-link" type="button" data-overview="sanns">Overview</button><a href="https://doi.org/10.1109/LCA.2026.3743912" target="_blank" rel="noopener">DOI</a><a href="https://caslab-yonsei.github.io/publications/cal26-2-skim/" target="_blank" rel="noopener">Project</a><a href="https://github.com/skkim-caslab/S-ANNS" target="_blank" rel="noopener">Code</a></div><ul class="tags"><li>Vector Search</li><li>Processing-in-Memory</li><li>Quantization</li></ul></div>
         </article>
         <article class="pub t-pim" id="blockpim" data-first>
           <p class="meta"><span class="venue">IEEE CAL</span><span class="tier tier-sci">SCI</span><span>2026</span><span>First author</span></p>
@@ -155,7 +156,7 @@
           <p class="pub-venue">IEEE Computer Architecture Letters (CAL), 2026</p>
           <p class="pub-summary">Hardware-aligned coarse-grained pruning with compact bitmaps lets sparse LLMs execute on standard dense PIM pipelines.</p>
           <p class="pub-result">Up to 8.0× over an NPU and 3.6× over sparse PIM</p>
-          <div class="work-foot"><div class="links"><button class="primary-link" type="button" data-overview="blockpim">Overview</button><a href="https://doi.org/10.1109/LCA.2026.3715204" target="_blank" rel="noopener">DOI</a><a href="https://caslab-yonsei.github.io/publications/cal26-skim/" target="_blank" rel="noopener">Project</a><a href="https://github.com/skkim-caslab/S-ANNS" target="_blank" rel="noopener">Code</a></div><ul class="tags"><li>Processing-in-Memory</li><li>Pruning</li><li>Sparse LLM</li></ul></div>
+          <div class="work-foot"><div class="links"><button class="primary-link" type="button" data-overview="blockpim">Overview</button><a href="https://doi.org/10.1109/LCA.2026.3715204" target="_blank" rel="noopener">DOI</a><a href="https://caslab-yonsei.github.io/publications/cal26-skim/" target="_blank" rel="noopener">Project</a><a href="https://github.com/skkim-caslab/BlockPIM" target="_blank" rel="noopener">Code</a></div><ul class="tags"><li>Processing-in-Memory</li><li>Pruning</li><li>Sparse LLM</li></ul></div>
         </article>
         <article class="pub t-search" id="cabin">
           <p class="meta"><span class="venue">IEEE CAL</span><span class="tier tier-sci">SCI</span><span>2026</span></p>
